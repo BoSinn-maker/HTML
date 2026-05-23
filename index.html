@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Site</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; padding-top: 80px; background-color: #121214; color: #ffffff; text-align: center; }
+    nav { background-color: #1a1a1e; padding: 15px 0; position: fixed; top: 0; left: 0; width: 100%; display: flex; justify-content: center; }
+    nav a { padding: 10px 25px; margin: 0 8px; border: 2px solid #00ffcc; border-radius: 30px; font-size: 15px; color: #00ffcc; font-weight: bold; text-decoration: none; transition: all 0.2s; }
+    nav a:hover { background-color: #00ffcc; color: #121214; }
+    .page { display: none; max-width: 700px; margin: 20px auto; padding: 30px; background: #1a1a1e; border-radius: 12px; }
+</style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Main</a>
+        <a href="about.html">About HTML</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contacts</a>
+    </nav>
+
+    <div id="index" class="page" style="display: block;">
+        <h1>Welcome on main page!</h1>
+        <p>Это главная страница этого сайта про HTML!</p>
+    </div>
+
+    <div id="about" class="page">
+        <h1>About HTML</h1>
+        <p>HTML это основа основ на которой строится весь код.
+             В него можно не только вписывать какой-либо текст,
+              но и сразу весь код включая style и script.</p>
+    </div>
+
+    <div id="services" class="page">
+        <h1>Services</h1>
+        <p>Основными сервисами (компиляторы) где используется HTML
+             является: Notepad++; Visual Studio Code; Sublime Text.
+            (Всю информацию про использование HTML взял с интернета, а не с ИИ.)</p>
+    </div>
+
+    <div id="contact" class="page">
+        <h1>Contacts</h1>
+        <p>Наши контакты: email@example.com</p>
+    </div>
+</body>
+</html>
